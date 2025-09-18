@@ -4,13 +4,12 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "dev": "node server/server.js",
-    "build": "vite build && vite build --ssr src/entry-server.jsx",
-    "serve": "node server/server.js"
-  },
+  "dev": "node server/server.js",
+  "build": "vite build && vite build --ssr src/entry-server.jsx",
+  "start": "node server/server.js"
+},
   "dependencies": {
     "express": "^4.18.2",
-    "next": "^15.5.3",
     "react": "^19.1.1",
     "react-dom": "^19.1.1"
   },
